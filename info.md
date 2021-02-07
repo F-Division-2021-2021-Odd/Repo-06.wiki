@@ -1,5 +1,3 @@
-|Need statement|
-|--------------|
 
 
 
@@ -10,6 +8,9 @@
 
 
 
+
+|Pertinent Information:|
+|----------------------|
 
 
 2.A gel rocker is a device which used in labotories for moleculer and biological mixing applications . rockers are often used in a place of shakers when less aggressive mixing is required . rockers are commoly used for staining and de- staining of gels after electrophoresis, hybridization, washing , blotting , cell culture, and gentle mixing.
