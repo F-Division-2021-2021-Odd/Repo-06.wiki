@@ -1,4 +1,4 @@
-hjf
+
 A rocker is a device used in laboratories for molecular and biological mixing applications. Rockers are often used in place of shakers when less aggressive mixing is required.
 
 Rockers are commonly used for staining and de-staining gels after electrophoresis, hybridization,[1] washing, blotting,[2] Cell culture[3] and gentle mixing.
