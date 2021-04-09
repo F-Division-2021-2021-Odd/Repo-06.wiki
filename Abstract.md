@@ -7,3 +7,4 @@ Two-dimensional rockers use a platform that moves in a seesaw motion to create w
 
 Typical features of laboratory rockers include variable speeds, and tilt angles. Rockers are often designed to accept stackable platforms or may be outfitted with multiple tiers to increase capacity without increasing the footprint.[4] Platform surfaces are usually covered with rubber pads to prevent objects from slipping during operation.
 
+![](VID-20210409-WA0002.mp4)
